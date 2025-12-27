@@ -1,3 +1,3 @@
-# Quantum Circuits Qiskit
+# SOL exam
 
 Repository with project and exercises of Operating Systems exam, multithreading code in C lang. 
